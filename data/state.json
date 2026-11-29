@@ -4197,8 +4197,11 @@
       "kind": "info",
       "cluster": "オンライン学習",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-29T10:03:09.313Z",
+      "structure": 2,
+      "publishedAt": "2026-11-29T10:04:38.609Z"
     },
     {
       "slug": "towa-dmmwebcamp",
@@ -4210,8 +4213,11 @@
       "kind": "info",
       "cluster": "転職保証付き",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-29T10:03:54.859Z",
+      "structure": 2,
+      "publishedAt": "2026-11-29T10:04:38.609Z"
     },
     {
       "slug": "towa-techcamp",
@@ -4223,8 +4229,11 @@
       "kind": "info",
       "cluster": "転職保証付き",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "rejected",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-29T10:04:38.274Z",
+      "structure": 2,
+      "rejectReason": "score=105; 構造: 段落の重複(本記事は広告を含みます。情報は2024年6月時点の公式サイト)"
     },
     {
       "slug": "towa-runteq",
@@ -13525,8 +13534,8 @@
       "publishedAt": "2026-11-28T16:38:03.696Z"
     }
   ],
-  "publishedCount": 292,
-  "estimatedMrrUsd": 87600,
+  "publishedCount": 294,
+  "estimatedMrrUsd": 88200,
   "history": [
     {
       "date": "2026-07-24",
@@ -14162,7 +14171,12 @@
       "date": "2026-11-28",
       "published": 292,
       "estimatedMrrUsd": 87600
+    },
+    {
+      "date": "2026-11-29",
+      "published": 294,
+      "estimatedMrrUsd": 88200
     }
   ],
-  "lastRun": "2026-11-28T16:38:09.327Z"
+  "lastRun": "2026-11-29T10:04:42.921Z"
 }

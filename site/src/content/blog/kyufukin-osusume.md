@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [CodeCampとは？特徴・コース・向いている人](/blog/towa-codecamp/)
+- [SHIFT TERAS CAMPUSとは？特徴・コース・向いている人](/blog/towa-dmmwebcamp/)
 - [生成AIで作業は速くなるが技能定着は10%しかない理由とは](/blog/news-20261128-uywt9/)
 - [若手社員の高頻度欠勤は基礎体力不足が原因か？子供時代の外遊び減少が影響](/blog/news-20261128-7ln3c/)
 - [通学・オンラインのプログラミングスクールの選び方](/blog/erabikata-tsugaku/)
-- [TechAcademyとは？特徴・コース・向いている人](/blog/towa-techacademy/)
-- [AI・データ分析のプログラミングスクールの選び方](/blog/erabikata-ai/)
