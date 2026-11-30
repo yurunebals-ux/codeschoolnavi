@@ -13727,10 +13727,103 @@
       "draftedAt": "2026-11-29T16:43:40.632Z",
       "structure": 2,
       "publishedAt": "2026-11-29T16:43:41.654Z"
+    },
+    {
+      "slug": "news-20261130-31d28",
+      "keyword": "GoogleがGemini利用でのアカウント停止は「誤検知」と断言、対策強化へ",
+      "template": "news:hot",
+      "tools": [],
+      "kind": "news",
+      "cluster": "ニュース",
+      "score": 96,
+      "status": "published",
+      "createdAt": "2026-11-30T20:47:53.452Z",
+      "news": {
+        "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
+        "link": "https://www.watch.impress.co.jp/docs/news/2160456.html",
+        "source": "watch.impress.co.jp",
+        "published": "2026年11月30日",
+        "snippet": "",
+        "text": "Googleは29日(米国時間)、コーディングエージェント「Google Antigravity」の利用で、Googleアカウントが「停止・無効化(BAN)」されることはないとの声明を発表した。あわせて、誤検知による停止については、改善に取り組む姿勢を示した。\nこの問題は、クラウドプラットフォーム「Railway」の開発者のNoah氏が29日に、「AntigravityでGoogleのAIモデルを使おうとして本人確認を求められた直後に、ボットの自動作成疑いでGoogleアカウント全体が停止された」とXに投稿したことがきっかけ。\nSigh… my google account got banned. https://t.co/XuL12jcYjO\nこの投稿に対し、Google AI StudioのテックリードのLogan Kilpatrick氏やGoogle DeepMindのスタッフも反応し、アカウントの停止は解除された。\nNoah氏は、解消の報告とともに、その要因として、「しばらく使っていなかったアカウント」で「ギフトで受け取ったトライアル期間を有効にした」ことを理由とし、「不正利用を示すいくつかのシグナルが検知され、アカウントが無効化されたのは理解できる」と投稿した。\nGoogleの広報アカウントもこの報告に対して、不正利用の「誤検知」であり、「アカウントの一時停止は、AntigravityやGeminiの利用によるものではない」と発表した。\n一方で、こうした問題が話題になる要因として、Googleアカウントはオンラインでの様々な活動で非常に重要な役割をになっていることが挙げられる。メールや写真、サービスやデバイスへのログインなど、多くのシーンでGoogleアカウントが使われていることから、停止されてしまう影響は非常に大きく、ソーシャルメディア上でも「GoogleアカウントのBAN」への不安の声は多い。\nそのため、Googleの声明においても、アカウント停止は、GeminiやAntigravityの利用とは一切関係がないことを強調。また、誤検知による停止時でも、SMS認証の適用を大幅に拡大し、ユーザーが直接解決できる利用停止件数を増やす取り組みを、明日から順次導入するなど対策強化することも明らかにしている。\nGoogleでは、「メール、写真、思い出が、Googleアカウントに保存されており、皆がどれほど頼りにしているか、我々は理解している」とし、今回の一時的なアカウント停止は、AntigravityやGeminiの利用によるものではないと強調。そのうえで、AntigravityやGeminiのユーザーが禁止利用ポリシーに違反した場合でも、基本的には対象となるサービスへのアクセスを事前警告の上で、無効化することはあるが、影響範囲はそのサービスに限定。Googleアカウントの他の機能へのアクセスには影響しないと説明している。\nまた、アカウントが一時的にロックされた場合でも、メール、写真、ファイルが削除されることはなく、アカウントの認証または異議申し立てが成功すれば、アカウントへの完全なアクセス権が回復できるとしている。\nYour emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions. First, what happened with @itsnoahd's account? This was a mistake on our part, and has nothing to do with AI usage. - We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access. - In rare cases, these protections trigger a “false positive.” - This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage. Did it have anything to do with usage of Gemini or Antigravity? No, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity. For Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account. Why do issues like this happen in the first place? - The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access. - False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process. What are you doing about this? - We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur. - We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow. It’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back. Keeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.",
+        "reactions": {
+          "threads": [
+            {
+              "platform": "はてなブックマーク",
+              "url": "https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/news/2160456.html",
+              "count": 151
+            }
+          ],
+          "comments": [
+            {
+              "platform": "はてなブックマーク",
+              "text": "Google+でつちかった「なんかあるとGmail巻き込んで死ぬから使えない」の信用力は2026年でも全然風化してないどころかますます強く光り輝いている。放射線かなにかか。"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "Googleの信用力！"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "もしGoogleが最初に超知能を作って世界を支配してしまったらと思うと本当に怖い。他社なら安心できるわけではないけど……"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "全く信用してない。AI に Gmail 読んでもらったり Google Doc 編集してもらうなら、他社 AI に権限渡す方が安全よね。なのでクラウドストレージも Google Drive は避けてる。"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "Googleですらイノベーションのジレンマから逃れられないというか、そりゃ今更そこにコストかけますと言っても信用されるはずもない。いざとなれば自らがEvilであることを一切躊躇しないであろうMetaのMuseに先行される所以"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "これが「騙して悪いが」の予兆だとすぐ見抜けるでしょ。 / SNSでGoogleを燃やせるイレギュラーじゃないとメインアカウントと紐付けてはいけない。 / コミュニティノートついてて草"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "メール連絡用とその他用で運用を分けざるを得ない日々"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "危険なプログラムを作成している疑いがあるとしてBANされてAndroidのパスワードマネージャーもろとも停止ですね分かります"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "たぶん「ない」と思う、「ない」んじゃないかな、まちょっと覚悟はしておけ。"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "muse にgmailの読み取り権限あげてるけど危ないかなぁ。"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "Googleの悪いところは、この手の発言に何の信頼性も無いところである"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "グーグル•メイトリックス「BANするのは最後にしてやると言ったな、あれは嘘だ」"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "停止してもろくに説明しないのが連中のやり方だし＼(^o^)／"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "Googleの誤BAN怖すぎなので、AI Proの特典で5TB貰っても、暗号化されたバックアップの置場にしか使えない。ついでに言うと、Geminiと連携した場合に、アクセス不可フォルダを指定できないのも✘"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "googleアカウントが生活の隅々まで浸透してしまってるのでそんな説明程度でリスクを負う事はできない"
+            }
+          ]
+        }
+      },
+      "draftedAt": "2026-11-30T20:48:03.813Z",
+      "structure": 2,
+      "publishedAt": "2026-11-30T20:48:05.227Z"
     }
   ],
-  "publishedCount": 299,
-  "estimatedMrrUsd": 89700,
+  "publishedCount": 300,
+  "estimatedMrrUsd": 90000,
   "history": [
     {
       "date": "2026-07-24",
@@ -14374,9 +14467,9 @@
     },
     {
       "date": "2026-11-30",
-      "published": 299,
-      "estimatedMrrUsd": 89700
+      "published": 300,
+      "estimatedMrrUsd": 90000
     }
   ],
-  "lastRun": "2026-11-30T11:21:53.056Z"
+  "lastRun": "2026-11-30T20:48:11.149Z"
 }

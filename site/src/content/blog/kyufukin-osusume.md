@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [GoogleがGemini利用でのアカウント停止は「誤検知」と断言、対策強化へ](/blog/news-20261130-31d28/)
 - [RUNTEQとは？特徴・コース・向いている人](/blog/towa-runteq/)
 - [ポテパンキャンプとは？特徴・コース・向いている人](/blog/towa-potepan/)
 - [COACHTECHとは？特徴・コース・向いている人](/blog/towa-coachtech/)
 - [6割が使うChatGPTに対し内製AIはなぜ浸透しないのか、ひろぎんHDの壁](/blog/news-20261129-eigun/)
-- [AI開発で増える禁止ルールは逆効果。自動検証が再発防止の鍵](/blog/news-20261129-xej6w/)
