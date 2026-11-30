@@ -180,6 +180,6 @@ RUNTEQの公式サイトには、学習途中での挫折や不安に対する�
 - [RUNTEQの料金は高い？月あたりで他校と比べた結果](/blog/ryokin-runteq/)
 - [RUNTEQの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-runteq/)
 - [RUNTEQは教育訓練給付金の対象？戻る金額・対象コース・申請の順番](/blog/kyufukin-runteq/)
+- [RUNTEQとは？特徴・コース・向いている人](/blog/towa-runteq/)
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
 - [ポテパンキャンプの料金は高い？月あたりで他校と比べた結果](/blog/ryokin-potepan/)
-- [ポテパンキャンプは自分に合う？評判で気になる3つの不安（年齢・返金・Rails特化）](/blog/yametoke-potepan/)

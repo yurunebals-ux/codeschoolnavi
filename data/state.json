@@ -4245,8 +4245,11 @@
       "kind": "info",
       "cluster": "転職特化",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-30T11:20:30.781Z",
+      "structure": 2,
+      "publishedAt": "2026-11-30T11:21:47.260Z"
     },
     {
       "slug": "towa-potepan",
@@ -4258,8 +4261,11 @@
       "kind": "info",
       "cluster": "転職特化",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-30T11:21:07.075Z",
+      "structure": 2,
+      "publishedAt": "2026-11-30T11:21:47.260Z"
     },
     {
       "slug": "towa-coachtech",
@@ -4271,8 +4277,11 @@
       "kind": "info",
       "cluster": "転職特化",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-11-30T11:21:46.796Z",
+      "structure": 2,
+      "publishedAt": "2026-11-30T11:21:47.260Z"
     },
     {
       "slug": "towa-samurai",
@@ -13720,8 +13729,8 @@
       "publishedAt": "2026-11-29T16:43:41.654Z"
     }
   ],
-  "publishedCount": 296,
-  "estimatedMrrUsd": 88800,
+  "publishedCount": 299,
+  "estimatedMrrUsd": 89700,
   "history": [
     {
       "date": "2026-07-24",
@@ -14362,7 +14371,12 @@
       "date": "2026-11-29",
       "published": 296,
       "estimatedMrrUsd": 88800
+    },
+    {
+      "date": "2026-11-30",
+      "published": 299,
+      "estimatedMrrUsd": 89700
     }
   ],
-  "lastRun": "2026-11-29T16:43:45.806Z"
+  "lastRun": "2026-11-30T11:21:53.056Z"
 }
