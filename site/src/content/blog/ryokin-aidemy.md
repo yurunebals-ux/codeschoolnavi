@@ -135,7 +135,7 @@ Aidemyは申し込み後8日以内であれば返金保証を受けられる仕�
 
 - [Aidemyの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-aidemy/)
 - [Aidemyは自分に合う？申込前に潰す3つの不安](/blog/yametoke-aidemy/)
+- [Aidemyとは？特徴・コース・向いている人](/blog/towa-aidemy/)
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
 - [キカガクの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-kikagaku/)
 - [DMM 生成AI CAMPの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-dmmaicamp/)
-- [AI・データ分析のプログラミングスクールおすすめ比較](/blog/osusume-hikaku-ai/)
