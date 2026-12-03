@@ -4325,8 +4325,11 @@
       "kind": "info",
       "cluster": "AI・データ分析",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-03T00:09:49.166Z",
+      "structure": 2,
+      "publishedAt": "2026-12-03T00:11:44.996Z"
     },
     {
       "slug": "towa-programmercollege",
@@ -4338,8 +4341,11 @@
       "kind": "info",
       "cluster": "無料スクール",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-03T00:10:44.169Z",
+      "structure": 2,
+      "publishedAt": "2026-12-03T00:11:44.997Z"
     },
     {
       "slug": "towa-techis",
@@ -4351,8 +4357,11 @@
       "kind": "info",
       "cluster": "マンツーマン指導",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-03T00:11:44.493Z",
+      "structure": 2,
+      "publishedAt": "2026-12-03T00:11:44.997Z"
     },
     {
       "slug": "towa-ninjacode",
@@ -14028,8 +14037,8 @@
       "rejectReason": "score=95; 見出しやや不足: 3; 内部リンクなし; 架空のスクール名（スクールA など）"
     }
   ],
-  "publishedCount": 303,
-  "estimatedMrrUsd": 90900,
+  "publishedCount": 306,
+  "estimatedMrrUsd": 91800,
   "history": [
     {
       "date": "2026-07-24",
@@ -14685,7 +14694,12 @@
       "date": "2026-12-02",
       "published": 303,
       "estimatedMrrUsd": 90900
+    },
+    {
+      "date": "2026-12-03",
+      "published": 306,
+      "estimatedMrrUsd": 91800
     }
   ],
-  "lastRun": "2026-12-02T17:13:28.662Z"
+  "lastRun": "2026-12-03T00:11:51.051Z"
 }
