@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [Microsoft Copilotの指摘を50%以上減らすLists運用法とは](/blog/news-20261203-52out/)
 - [プログラマカレッジとは？特徴・コース・向いている人](/blog/towa-programmercollege/)
 - [テックアイエスとは？特徴・コース・向いている人](/blog/towa-techis/)
 - [キカガクとは？特徴・コース・向いている人](/blog/towa-kikagaku/)
 - [日本市場で失敗した採用AIが米国で売れた3つの理由](/blog/news-20261202-16sch/)
-- [Aidemyとは？特徴・コース・向いている人](/blog/towa-aidemy/)
