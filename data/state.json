@@ -4373,8 +4373,11 @@
       "kind": "info",
       "cluster": "オンライン学習",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-04T03:00:15.394Z",
+      "structure": 2,
+      "publishedAt": "2026-12-04T03:01:32.637Z"
     },
     {
       "slug": "towa-dmmaicamp",
@@ -4386,8 +4389,11 @@
       "kind": "info",
       "cluster": "AI・データ分析",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-04T03:00:51.586Z",
+      "structure": 2,
+      "publishedAt": "2026-12-04T03:01:32.637Z"
     },
     {
       "slug": "towa-winschool",
@@ -4399,8 +4405,11 @@
       "kind": "info",
       "cluster": "通学・オンライン",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-04T03:01:32.143Z",
+      "structure": 2,
+      "publishedAt": "2026-12-04T03:01:32.637Z"
     },
     {
       "slug": "towa-skillhacks",
@@ -14183,8 +14192,8 @@
       "publishedAt": "2026-12-03T21:19:03.333Z"
     }
   ],
-  "publishedCount": 308,
-  "estimatedMrrUsd": 92400,
+  "publishedCount": 311,
+  "estimatedMrrUsd": 93300,
   "history": [
     {
       "date": "2026-07-24",
@@ -14845,7 +14854,12 @@
       "date": "2026-12-03",
       "published": 308,
       "estimatedMrrUsd": 92400
+    },
+    {
+      "date": "2026-12-04",
+      "published": 311,
+      "estimatedMrrUsd": 93300
     }
   ],
-  "lastRun": "2026-12-03T21:19:08.798Z"
+  "lastRun": "2026-12-04T03:01:38.844Z"
 }

@@ -115,8 +115,8 @@ SHIFT TERAS CAMPUSは転職保証付きで169,800円から、テックキャン�
 ## あわせて読みたい
 
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
+- [忍者CODEとは？特徴・コース・向いている人](/blog/towa-ninjacode/)
+- [DMM 生成AI CAMPとは？特徴・コース・向いている人](/blog/towa-dmmaicamp/)
+- [Winスクールとは？特徴・コース・向いている人](/blog/towa-winschool/)
 - [ソニーは「プロ文系」、NECは「異動できる人」を評価する理由とは](/blog/news-20261203-1ekcq/)
 - [Microsoft Copilotの指摘を50%以上減らすLists運用法とは](/blog/news-20261203-52out/)
-- [プログラマカレッジとは？特徴・コース・向いている人](/blog/towa-programmercollege/)
-- [テックアイエスとは？特徴・コース・向いている人](/blog/towa-techis/)
-- [キカガクとは？特徴・コース・向いている人](/blog/towa-kikagaku/)
