@@ -163,6 +163,6 @@ TechAcademy、CodeCampは一般教育訓練に該当し、給付率20%、上限4
 - [フィヨルドブートキャンプの料金は高い？月あたりで他校と比べた結果](/blog/ryokin-fjord/)
 - [フィヨルドブートキャンプは自分に合う？申込前に潰す3つの不安](/blog/yametoke-fjord/)
 - [フィヨルドブートキャンプの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-fjord/)
+- [フィヨルドブートキャンプとは？特徴・コース・向いている人](/blog/towa-fjord/)
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
 - [techmeetsの料金は高い？月あたりで他校と比べた結果](/blog/ryokin-techmeets/)
-- [techmeetsは自分に合う？申込前に潰す3つの不安](/blog/yametoke-techmeets/)

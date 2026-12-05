@@ -4421,8 +4421,11 @@
       "kind": "info",
       "cluster": "独学・買い切り",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-05T10:25:51.366Z",
+      "structure": 2,
+      "publishedAt": "2026-12-05T10:27:05.599Z"
     },
     {
       "slug": "towa-fjord",
@@ -4434,8 +4437,11 @@
       "kind": "info",
       "cluster": "オンライン学習",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-05T10:26:28.790Z",
+      "structure": 2,
+      "publishedAt": "2026-12-05T10:27:05.600Z"
     },
     {
       "slug": "towa-techmeets",
@@ -4447,8 +4453,11 @@
       "kind": "info",
       "cluster": "オンライン学習",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-05T10:27:05.264Z",
+      "structure": 2,
+      "publishedAt": "2026-12-05T10:27:05.600Z"
     },
     {
       "slug": "towa-uzuzcollege",
@@ -14310,8 +14319,8 @@
       "publishedAt": "2026-12-05T03:17:21.983Z"
     }
   ],
-  "publishedCount": 313,
-  "estimatedMrrUsd": 93900,
+  "publishedCount": 316,
+  "estimatedMrrUsd": 94800,
   "history": [
     {
       "date": "2026-07-24",
@@ -14980,9 +14989,9 @@
     },
     {
       "date": "2026-12-05",
-      "published": 313,
-      "estimatedMrrUsd": 93900
+      "published": 316,
+      "estimatedMrrUsd": 94800
     }
   ],
-  "lastRun": "2026-12-05T03:17:28.219Z"
+  "lastRun": "2026-12-05T10:27:09.975Z"
 }
