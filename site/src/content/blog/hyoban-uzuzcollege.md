@@ -171,6 +171,6 @@ RUNTEQは約9ヶ月の長期コースで受講料が550,000円超。Web開発の
 - [ウズウズカレッジの料金は高い？月あたりで他校と比べた結果](/blog/ryokin-uzuzcollege/)
 - [ウズウズカレッジは自分に合う？申込前に潰す3つの不安](/blog/yametoke-uzuzcollege/)
 - [ウズウズカレッジに教育訓練給付金は使える？対象外の場合に使える制度と実質負担](/blog/kyufukin-uzuzcollege/)
+- [ウズウズカレッジとは？特徴・コース・向いている人](/blog/towa-uzuzcollege/)
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
 - [未経験者におすすめの資格・就職支援プログラミングスクール](/blog/osusume-tenshoku-mikeiken/)
-- [社会人におすすめの資格・就職支援プログラミングスクール](/blog/osusume-tenshoku-shakaijin/)

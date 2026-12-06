@@ -4469,8 +4469,11 @@
       "kind": "info",
       "cluster": "資格・就職支援",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-06T10:07:00.326Z",
+      "structure": 2,
+      "publishedAt": "2026-12-06T10:08:12.069Z"
     },
     {
       "slug": "towa-skillupai",
@@ -4482,8 +4485,11 @@
       "kind": "info",
       "cluster": "AI・データ分析",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-06T10:07:26.613Z",
+      "structure": 2,
+      "publishedAt": "2026-12-06T10:08:12.069Z"
     },
     {
       "slug": "towa-aijobcolle",
@@ -4495,8 +4501,11 @@
       "kind": "info",
       "cluster": "AI・データ分析",
       "score": 45,
-      "status": "queued",
-      "createdAt": "2026-09-19T07:11:41.729Z"
+      "status": "published",
+      "createdAt": "2026-09-19T07:11:41.729Z",
+      "draftedAt": "2026-12-06T10:08:11.573Z",
+      "structure": 2,
+      "publishedAt": "2026-12-06T10:08:12.070Z"
     },
     {
       "slug": "towa-avilen",
@@ -14319,8 +14328,8 @@
       "publishedAt": "2026-12-05T03:17:21.983Z"
     }
   ],
-  "publishedCount": 316,
-  "estimatedMrrUsd": 94800,
+  "publishedCount": 319,
+  "estimatedMrrUsd": 95700,
   "history": [
     {
       "date": "2026-07-24",
@@ -14991,7 +15000,12 @@
       "date": "2026-12-05",
       "published": 316,
       "estimatedMrrUsd": 94800
+    },
+    {
+      "date": "2026-12-06",
+      "published": 319,
+      "estimatedMrrUsd": 95700
     }
   ],
-  "lastRun": "2026-12-05T10:27:09.975Z"
+  "lastRun": "2026-12-06T10:08:18.578Z"
 }

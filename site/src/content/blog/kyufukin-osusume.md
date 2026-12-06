@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [AIジョブカレとは？特徴・コース・向いている人](/blog/towa-aijobcolle/)
+- [ウズウズカレッジとは？特徴・コース・向いている人](/blog/towa-uzuzcollege/)
+- [スキルアップAIとは？特徴・コース・向いている人](/blog/towa-skillupai/)
 - [フィヨルドブートキャンプとは？特徴・コース・向いている人](/blog/towa-fjord/)
 - [techmeetsとは？特徴・コース・向いている人](/blog/towa-techmeets/)
-- [SkillHacksとは？特徴・コース・向いている人](/blog/towa-skillhacks/)
-- [AI活用で1年後の業務効率が3倍に変わった松尾研究所の現実](/blog/news-20261205-1kbdv/)
-- [AI活用で開発速度3倍も要件定義を見直さなければ損する理由](/blog/news-20261204-ib7as/)
