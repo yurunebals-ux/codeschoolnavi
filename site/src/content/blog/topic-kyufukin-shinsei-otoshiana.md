@@ -115,8 +115,8 @@ SHIFT TERAS CAMPUSは転職保証付きで169,800円から、テックキャン�
 ## あわせて読みたい
 
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
+- [OpenAIとAnthropicのAI解析が示す耐量子暗号前倒しのリスクとは](/blog/news-20261207-xvtsc/)
 - [AIジョブカレとは？特徴・コース・向いている人](/blog/towa-aijobcolle/)
 - [ウズウズカレッジとは？特徴・コース・向いている人](/blog/towa-uzuzcollege/)
 - [スキルアップAIとは？特徴・コース・向いている人](/blog/towa-skillupai/)
 - [フィヨルドブートキャンプとは？特徴・コース・向いている人](/blog/towa-fjord/)
-- [techmeetsとは？特徴・コース・向いている人](/blog/towa-techmeets/)
