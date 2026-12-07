@@ -149,7 +149,7 @@ AVILENの公式サイトには返金保証の記載がない。Aidemyのよう�
 
 - [AVILENは自分に合う？申込前に潰す3つの不安](/blog/yametoke-avilen/)
 - [AVILENに教育訓練給付金は使える？対象外の場合に使える制度と実質負担](/blog/kyufukin-avilen/)
+- [AVILENとは？特徴・コース・向いている人](/blog/towa-avilen/)
 - [給付金対象のプログラミングスクールおすすめ｜実質負担額と申請手順を解説](/blog/kyufukin-osusume/)
 - [Aidemyの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-aidemy/)
 - [キカガクの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-kikagaku/)
-- [DMM 生成AI CAMPの評判・口コミは？不満の声の真相と向いている人](/blog/hyoban-dmmaicamp/)
