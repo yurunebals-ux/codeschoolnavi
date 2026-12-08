@@ -14468,10 +14468,63 @@
       "draftedAt": "2026-12-07T11:14:40.804Z",
       "structure": 2,
       "publishedAt": "2026-12-07T11:16:14.360Z"
+    },
+    {
+      "slug": "news-20261208-3aea5",
+      "keyword": "AIが2分で完了、無料「BrowserOS neo」のブラウザ操作自動化は損か得か",
+      "template": "news:hot",
+      "tools": [],
+      "kind": "news",
+      "cluster": "ニュース",
+      "score": 96,
+      "status": "published",
+      "createdAt": "2026-12-08T07:23:38.971Z",
+      "news": {
+        "title": "普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた",
+        "link": "https://gigazine.net/news/20261207-browseros-neo/",
+        "source": "gigazine.net",
+        "published": "2026年12月7日",
+        "snippet": "無料で使えるオープンソースの「BrowserOS neo」はClaude CodeやCodexなどのAIエージェントと接続できるウェブブラウザです。自分がログインした状態のウェブサービスをAIエージェントに操作させることが可能なほか、AIエージェントがタスクを実行している間もユーザーが別のタブでウェブサイトを閲覧できたり、AIエージ...",
+        "text": "親愛なる読者の皆さまへ。ご存じの通り価格高騰などの悪影響でサーバー運営がとても苦しい状態です。回線や台数を整理し見直せる部分は全て見直しましたが、やはりまだ危険水域です。このままだと1ページを10分割ぐらいして無理矢理PVを増やさざるを得なくなってしまいます。そこで、GIGAZINEの物理的なサーバーたちを、たった1円でも良いので親愛なる読者の皆さまに支援してもらえればとっても助かります！今すぐ寄付は上のボタンから！ ・これまでGIGAZINEを支援してくれたメンバーのリスト\n無料で使えるオープンソースの「BrowserOS neo」はClaude CodeやCodexなどのAIエージェントと接続できるウェブブラウザです。自分がログインした状態のウェブサービスをAIエージェントに操作させることが可能なほか、AIエージェントがタスクを実行している間もユーザーが別のタブでウェブサイトを閲覧できたり、AIエージェントがブラウザを操作した様子を後からムービーのように再生することもできたりするとのこと。実際に使って使い勝手を確かめてみました。 BrowserOS neo: The Missing Browser for Claude, Cowork & Codex https://www.browseros.com/ GitHub - browseros-ai/BrowserOS: The browser built for your agents! https://github.com/browseros-ai/BrowserOS GIGAZINEでは2025年7月にAIエージェントを搭載したオープンソースのブラウザ「BrowserOS」をレビューしています。 無料でローカルPC内のAIエージェントと自動連携して動くオープンソースのブラウザ「BrowserOS」、Perplexity Cometの代わりに使えてOpenAI・Claude・Gemini・OllamaのAIモデルも使用可能 - GIGAZINE\nBrowserOSはブラウザ側で使用するAIモデルを設定し、ブラウザ内でAIに指示を出すという仕組みでした。一方でBrowserOS neoは普段使っているAIエージェントにブラウザを操作させるための別個のブラウザとして開発されており、AIエージェントとブラウザをMCP(Model Context Protocol)で接続するという仕組みになっています。 ◆1：BrowserOS neoをインストールする BrowserOS neoはWindows・macOS・Linuxに対応しています。今回はWindows版を使用します。まずはダウンロードページにアクセスし、「Windows」をクリック。\n特に何かを設定することもなく、いきなりインストールが始まりました。\n途中でネットワークへのアクセス許可を求められるので「許可」をクリックします。\nインストールが完了し、自動でBrowserOS neoが起動しました。チャットボット風の画面で初期設定を行う模様。「Set me up」をクリックします。\n普段使っているブラウザからブックマークやパスワードなどをインポートすることができますが、今回はAIエージェントに操作させるためのブラウザということで、普段使っているブラウザのデータはインポートせずに使用します。「Not now」をクリック。\nこれで初期設定も完了です。BrowserOS neoはChromiumをベースに開発されているため、まるでGoogle Chromeのような見た目＆操作感になっています。手動でウェブサイトを閲覧できるほか、Chrome向けの拡張機能も使用可能とのこと。\n新しいタブを開くとBrowserOS neoのダッシュボードが表示されました。\n◆2：AIエージェントと接続する BrowserOS neoにはMCPサーバーが組み込まれており、Claude CodeやCodex、CursorなどのMCPに対応したAIエージェントからブラウザを操作することが可能です。ダッシュボードの「Connected agents」のタブを見るとPCにインストールしてあったVS Codeへの接続が完了していると表示されていました。\n今回はOpenAIのCodexを使います。Microsoft StoreからChatGPTのアプリを入手し、インストールします。\nBrowserOS neoの画面を見ると自動で接続が行われており、「Codex」が「Ready to use(準備完了)」と表示されています。\nChatGPTアプリのスキルをチェックすると、「Browseros Neo」というスキルが自動でインストールされています。これでCodexからBrowserOS neoを使用できるようになったというわけ。\n◆3：AIエージェントにブラウザを操作させてみる 早速CodexにBrowserOS neoを操作させてみます。GIGAZINEにアクセスして最新記事を取得するように「BrowserOS neoを使ってGIGAZINEにアクセスし、最新記事3件について記事タイトル、公開日時、URLを取得してまとめてください」と指示を出します。\nコマンドの使用許可を求められるので「一度だけ許可」をクリック。\nまた使用許可を求められました。タスクを遂行するにあたり、こうして何度も許可を求められるので都度「一度だけ許可」をクリックしました。\nCodexの作業中にBrowserOS neoを確認するとAIエージェント用のタブグループが作成されており、その中でAIエージェントが作業を行っていることが分かります。AIエージェントがブラウザを操作している間もユーザーは別のタブでウェブサイトを閲覧できるようになっていました。\n「最新記事3件について～」と指示した通り、最新記事3件がそれぞれ別のタブで開かれています。問題なく動いている模様。\n2分23秒でタスクが完了しました。取得した記事タイトル、公開日時、URLを実際の記事と比較してみたところ、いずれも正しい情報が取得できていました。\nなお、途中のコマンド実行の承認待ちでかなり時間を使っているので、今後は「代わりに承認」設定にしておくことにしました。\n◆4：AIエージェントがブラウザを操作した様子を後から確認する AIエージェントにブラウザの操作を任せた際に気になるのが「AIが指示通りの操作を行ったのかどうか」という点。BrowserOS neoではAIエージェントがブラウザを操作した際のセッションが保存されており、後から操作内容を再生することが可能です。 ダッシュボードの「History」欄を開くとこれまでBrowserOS neoを使用して行ったタスクが一覧で表示されます。先ほどの「gigazine-latest-articles」をクリック。\n開いたタブそれぞれについて、画面録画が残っていました。また、右側には主要な出来事が時系列で表示されています。\nAIエージェントがどのページにアクセスしてどのような操作を行ったのかを後から確認できるため、AIエージェントが間違った回答を返してきた際にどの段階でミスが生じたのかを調べるのに役立ちそうです。 ◆5：作業内容をスキルとして保存して再利用できるようにする また、繰り返し行う作業についてはスキルとして保存する機能も用意されています。BrowserOS neoのダッシュボードから「Skills」タブを開き、「Copy」をクリックしてスキル保存用のプロンプトをコピーします。\nBrowserOS neoのSkills画面にも保存したスキルが表示され、スキルを使用するためのプロンプトがコピーできるようになっていました。AIエージェントが次回以降に同じ作業を行う際には保存した手順を利用できるため、トークンの消費量を抑えることができるとのことです。\nBrowserOS neoはAGPL-3.0ライセンスの下でオープンソースで開発されており、無料で使用可能です。ソースコードはGitHubで公開されています。\n・関連記事 無料でAI向けのブラウザ自動化ができる「Browser4」 - GIGAZINE AIモデルでブラウザを自動操作できる「Browser-Use」、オープンソースで開発され自然言語で簡単に指示可能 - GIGAZINE AIエージェントでPuppeteer・Playwright・Seleniumを制御してブラウザを自動操作しAPI化もできる「Steel」 - GIGAZINE ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る - GIGAZINE 無料で簡単にAIエージェントでブラウザやファイルの自動操作ができる「Agent Zero」、ChatGPT・Claude・Geminiと連携できローカルAIも使用可能 - GIGAZINE\n2026年12月07日 22時00分00秒 in AI, ソフトウェア, レビュー, Posted by log1d_ts\nYou can read the machine translated English article I tried out 'BrowserOS neo,' a free and ….\nお邪魔して申し訳ないです。読者のための記事を掲載し続けるため、どうかサーバー代として300円をご寄付いただけないでしょうか。",
+        "reactions": {
+          "threads": [
+            {
+              "platform": "はてなブックマーク",
+              "url": "https://b.hatena.ne.jp/entry/s/gigazine.net/news/20261207-browseros-neo/",
+              "count": 53
+            }
+          ],
+          "comments": [
+            {
+              "platform": "はてなブックマーク",
+              "text": "まあMuseでできるんだけどね"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "codex使ってるとbrave等を拡張機能を経由して既に実現してたけど"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "ego liteじゃあかんのか?"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "こう言うのって広告とかダークパターンにどれほど耐えられるんだろう"
+            },
+            {
+              "platform": "はてなブックマーク",
+              "text": "MCP経由で既存エージェントにブラウザ操作させられるの便利だな 録画で挙動追えるのも地味に助かる"
+            }
+          ]
+        }
+      },
+      "draftedAt": "2026-12-08T07:23:53.653Z",
+      "structure": 2,
+      "publishedAt": "2026-12-08T07:23:54.795Z"
     }
   ],
-  "publishedCount": 323,
-  "estimatedMrrUsd": 96900,
+  "publishedCount": 324,
+  "estimatedMrrUsd": 97200,
   "history": [
     {
       "date": "2026-07-24",
@@ -15152,7 +15205,12 @@
       "date": "2026-12-07",
       "published": 323,
       "estimatedMrrUsd": 96900
+    },
+    {
+      "date": "2026-12-08",
+      "published": 324,
+      "estimatedMrrUsd": 97200
     }
   ],
-  "lastRun": "2026-12-07T11:16:19.287Z"
+  "lastRun": "2026-12-08T07:24:00.896Z"
 }
