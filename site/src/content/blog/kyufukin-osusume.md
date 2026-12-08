@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [バイテック生成AIとは？特徴・コース・向いている人](/blog/towa-bytech/)
+- [バイテックGEEKとは？特徴・コース・向いている人](/blog/towa-bytechgeek/)
+- [月7万人利用の家系ラーメンアプリが毎月赤字、AI活用の開発費と維持費は？](/blog/news-20261208-sph5g/)
 - [AIが2分で完了、無料「BrowserOS neo」のブラウザ操作自動化は損か得か](/blog/news-20261208-3aea5/)
 - [クリプテックアカデミアとは？特徴・コース・向いている人](/blog/towa-cryptech/)
-- [AI活用は「基礎理解」「人の判断」「正確なルール把握」が分かれ目](/blog/news-20261207-50pem/)
-- [AVILENとは？特徴・コース・向いている人](/blog/towa-avilen/)
-- [OpenAIとAnthropicのAI解析が示す耐量子暗号前倒しのリスクとは](/blog/news-20261207-xvtsc/)
