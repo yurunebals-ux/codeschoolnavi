@@ -15305,7 +15305,12 @@
       "date": "2026-12-08",
       "published": 327,
       "estimatedMrrUsd": 98100
+    },
+    {
+      "date": "2026-12-09",
+      "published": 327,
+      "estimatedMrrUsd": 98100
     }
   ],
-  "lastRun": "2026-12-08T13:01:23.158Z"
+  "lastRun": "2026-12-09T14:32:18.262Z"
 }
