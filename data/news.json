@@ -979,7 +979,12 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003795/",
       "slug": "news-20261208-sph5g",
       "date": "2026-12-08"
+    },
+    {
+      "link": "https://tech.speee.jp/entry/ai-mock-better-product",
+      "slug": "news-20261210-1d7yu",
+      "date": "2026-12-10"
     }
   ],
-  "lastRun": "2026-12-08"
+  "lastRun": "2026-12-10"
 }
