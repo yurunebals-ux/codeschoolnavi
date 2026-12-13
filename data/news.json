@@ -1004,7 +1004,17 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VTFvM01Rb2owZkF2cC1LcUtsMGVsamtod0VsM2dQN1NoZnBRNERjMjN0S2NHb0dGZnNCWTRBVmdxZzZIdXNVWTQ0WFI5VXZnVXd5MVQ0cU1SSGxFMXBEQ2liRVdRUnM0bWc?oc=5",
       "slug": "news-20261212-1nuu0",
       "date": "2026-12-12"
+    },
+    {
+      "link": "https://note.com/renovia/n/nee1cfee53f07",
+      "slug": "news-20261213-1r3jp",
+      "date": "2026-12-13"
+    },
+    {
+      "link": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "slug": "news-20261213-p2f4f",
+      "date": "2026-12-13"
     }
   ],
-  "lastRun": "2026-12-12"
+  "lastRun": "2026-12-13"
 }
