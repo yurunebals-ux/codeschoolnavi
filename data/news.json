@@ -1034,7 +1034,17 @@
       "link": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
       "slug": "news-20261214-1t81t",
       "date": "2026-12-14"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+      "slug": "news-20261215-jb350",
+      "date": "2026-12-15"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "slug": "news-20261215-1epoc",
+      "date": "2026-12-15"
     }
   ],
-  "lastRun": "2026-12-14"
+  "lastRun": "2026-12-15"
 }
