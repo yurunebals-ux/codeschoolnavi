@@ -16413,7 +16413,12 @@
       "date": "2026-12-16",
       "published": 340,
       "estimatedMrrUsd": 102000
+    },
+    {
+      "date": "2026-12-17",
+      "published": 340,
+      "estimatedMrrUsd": 102000
     }
   ],
-  "lastRun": "2026-12-16T18:39:04.389Z"
+  "lastRun": "2026-12-17T08:14:25.480Z"
 }
