@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [Google Gemini Liveが作業を続行、会話後もAIが複数業務を処理する無料機能](/blog/news-20261217-1qcaa/)
 - [Ruby開発でAIに任せると見える、人間の仕事と限界とは](/blog/news-20261216-10ysz/)
 - [AIで自作ツールが月100時間維持作業に陥った理由とは](/blog/news-20261216-9ifqc/)
 - [IT業界の求人が急減、2008年リーマン前夜の状況と似ている理由](/blog/news-20261215-fz4es/)
 - [生成AI影響の職種で初任給11%減、中途採用も減少した理由](/blog/news-20261215-1epoc/)
-- [Wantedlyが全サービス停止、不正アクセスで名刺管理も影響](/blog/news-20261215-jb350/)
