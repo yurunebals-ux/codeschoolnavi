@@ -1064,7 +1064,27 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/",
       "slug": "news-20261217-1qcaa",
       "date": "2026-12-17"
+    },
+    {
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "slug": "news-20261218-1lml8",
+      "date": "2026-12-18"
+    },
+    {
+      "link": "https://www.nikkei.com/article/DGXZQOUF269AR0W6A121C2000000/",
+      "slug": "news-20261218-1lml8",
+      "date": "2026-12-18"
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaTFfcm9ydlZncThSR0lWSTgtZmV4SDk1MkVuSGh6a0lURFktOWpubjV1cnpZblk3UlRaejNNQU5aTmtuQmVzeG5jN3RWQW1QQUVZanI3cU9hRDZTY2kyckNwQ2lGU3pVNnY4Mg?oc=5",
+      "slug": "news-20261218-1lml8",
+      "date": "2026-12-18"
+    },
+    {
+      "link": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
+      "slug": "news-20261218-1lml8",
+      "date": "2026-12-18"
     }
   ],
-  "lastRun": "2026-12-17"
+  "lastRun": "2026-12-18"
 }
