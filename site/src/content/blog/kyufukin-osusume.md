@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [Claudeの新音声入力「クイック入力」がPCアプリ対応、無料でも利用可能](/blog/news-20261221-17ul4/)
+- [Claude導入で年収50万円増、京都旅館が示すAIの現実的効果](/blog/news-20261221-1auss/)
 - [1Passwordの情報流出は偽面接が発端、AIも関与か24分で被害抑制](/blog/news-20261220-17u5w/)
 - [AIで知識優位が消えた職場、朝型勤務と出社の価値はどう変わったか](/blog/news-20261220-13bur/)
 - [AIスキル共有はなぜ使われないのか。説明不足と信頼の壁が原因](/blog/news-20261220-u80vd/)
-- [AI活用で仕事も開発も速くなるが、人間の意志は不可欠だ](/blog/news-20261218-1lml8/)
-- [Google Gemini Liveが作業を続行、会話後もAIが複数業務を処理する無料機能](/blog/news-20261217-1qcaa/)
