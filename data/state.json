@@ -17481,7 +17481,12 @@
       "date": "2026-12-23",
       "published": 352,
       "estimatedMrrUsd": 105600
+    },
+    {
+      "date": "2026-12-24",
+      "published": 352,
+      "estimatedMrrUsd": 105600
     }
   ],
-  "lastRun": "2026-12-23T15:29:54.919Z"
+  "lastRun": "2026-12-24T08:32:44.779Z"
 }
