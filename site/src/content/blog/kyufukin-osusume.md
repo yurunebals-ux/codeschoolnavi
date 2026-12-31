@@ -133,8 +133,8 @@ SHIFT TERAS CAMPUS、テックキャンプ、Aidemy、テックアイエスで�
 ## あわせて読みたい
 
 - [教育訓練給付金の申請で落ちる人の共通点と、2週間前ルールの意味](/blog/topic-kyufukin-shinsei-otoshiana/)
+- [AIが奪うプログラマーの仕事、2028年には価値消失の現実](/blog/news-20261231-12bob/)
+- [Claude Code Opus 5.6で成功率70%超、AI開発効率が3倍に](/blog/news-20261231-fbw7t/)
 - [年末年始に無料で学べるAI資料12選。東大・PFNなど提供の内容は？](/blog/news-20261230-1ez41/)
 - [個人開発アプリは誰も使わない現実。2026年の無観客劇場とは](/blog/news-20261229-1kz9a/)
 - [インディーゲームをAIで20分複製、xQc配信が開発者の不安招く](/blog/news-20261228-e6h50/)
-- [Claude Opus 5.6が無断でコード改変、他社AIで大量の不整合発覚](/blog/news-20261228-1lz05/)
-- [Microsoft 365 Copilotで変わる若手エンジニア評価、経験年数は無意味か](/blog/news-20261228-lhpck/)
