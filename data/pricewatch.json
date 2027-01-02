@@ -15,7 +15,7 @@
           "source": "https://techacademy.jp/course"
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "dmmwebcamp": {
       "name": "SHIFT TERAS CAMPUS（旧DMM WEBCAMP）",
@@ -33,7 +33,7 @@
         }
       ],
       "lastChecked": "2026-12-24",
-      "lastError": "2027-01-01: HTTP 503"
+      "lastError": "2027-01-02: HTTP 503"
     },
     "techcamp": {
       "name": "テックキャンプ",
@@ -72,7 +72,7 @@
           "source": "https://tech-camp.in/"
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "codecamp": {
       "name": "CodeCamp",
@@ -92,7 +92,7 @@
           "source": "https://codecamp.jp/courses"
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "runteq": {
       "name": "RUNTEQ",
@@ -125,7 +125,7 @@
           "min": 22600
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "kikagaku": {
       "name": "キカガク",
@@ -141,14 +141,14 @@
           "source": "https://www.kikagaku.ai/campaign/"
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     },
     "aidemy": {
       "name": "Aidemy",
       "url": "https://aidemy.net/",
       "observations": [],
       "lastChecked": "2026-07-24",
-      "lastError": "2027-01-01: 価格表記を検出できず"
+      "lastError": "2027-01-02: 価格表記を検出できず"
     },
     "techis": {
       "name": "テックアイエス",
@@ -164,7 +164,7 @@
           "source": "https://techis.jp/"
         }
       ],
-      "lastChecked": "2027-01-01"
+      "lastChecked": "2027-01-02"
     }
   }
 }
